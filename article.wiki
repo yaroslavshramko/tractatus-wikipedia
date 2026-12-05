@@ -9,6 +9,16 @@
 
 == Історія написання та публікації ==
 
+Задум «Трактату» формувався в процесі досліджень Вітгенштайном проблем основ математики й логіки. Важливу роль у його філософському становленні відіграли праці [[Готлоб Фреге|Готлоба Фреге]] та Бертрана Рассела. За порадою Фреге Вітгенштайн 1911 року вирушив до Кембриджа, де працював під керівництвом Рассела. У 1913–1914 роках він продовжував свої логічні дослідження в Норвегії.<ref name="SEP"/>
+
+Робота над твором тривала під час [[Перша світова війна|Першої світової війни]], у якій Вітгенштайн брав участь як військовослужбовець австро-угорської армії. Влітку 1918 року, перебуваючи у відпустці, він завершив рукопис праці.<ref>Klagge, James C. [https://wittgenstein2021.univie.ac.at/fileadmin/user_upload/k_wittgenstein2021/Vortragsunterlagen/Tractatus_in_Context_An_Overview_Klagge.pdf ''Tractatus in Context: An Overview'']. 2021, 1.</ref> Наприкінці війни Вітгенштайн потрапив до італійського полону. У червні 1919 року за сприяння Джона Мейнарда Кейнса машинопис твору був переданий Расселу.<ref name="Schmidt">Schmidt, Alfred. [https://wab.uib.no/ojs/index.php/nwr/article/viewFile/1897/pdf The Wittgenstein Collection of the Austrian National Library]. ''Nordic Wittgenstein Review'', 3 (1), 2014, 161–162.</ref>
+
+У грудні 1919 року Вітгенштайн і Рассел зустрілися в Гаазі, де протягом тижня обговорювали зміст праці.<ref>Russell, Bertrand. Лист до Оттолайн Моррелл від 20 грудня 1919 року. У: Jareño-Alarcón, Joaquín (ed.). [https://catalogimages.wiley.com/images/db/pdf/9781394162888.excerpt.pdf#page=40 ''Ludwig Wittgenstein: The Meaning of Life'']. Wiley-Blackwell, 2023, 40.</ref> Рассел сприяв публікації твору й написав до нього вступ. Проте Вітгенштайн критично поставився до Расселового розуміння основних ідей твору.<ref>Jareño-Alarcón, Joaquín (ed.). ''Ludwig Wittgenstein: The Meaning of Life''. Wiley-Blackwell, 2023, 39.</ref><ref name="SEP"/>
+
+Вперше твір було опубліковано німецькою мовою під назвою ''Logisch-philosophische Abhandlung'' у журналі ''Annalen der Naturphilosophie'' (том 14, випуск 3–4, 1921, 185–262). Хоча випуск датований 1921 роком, фактично він вийшов друком на початку квітня 1922 року.<ref>Wittgenstein, Ludwig. [https://www.mpi.nl/publications/item2407573/logisch-philosophische-abhandlung Logisch-philosophische Abhandlung]. ''Annalen der Naturphilosophie'', 14, 1921, 185–262.</ref><ref name="Schmidt"/>
+
+У листопаді 1922 року в Лондоні у видавництві Kegan Paul, Trench, Trubner &amp; Co. вийшло окреме двомовне німецько-англійське видання під назвою ''Tractatus Logico-Philosophicus'' зі вступом Рассела. У підготовці англійського перекладу брали участь Чарлз Кей Огден і Френк Ремзі. Вітгенштайн брав активну участь у виправленні перекладу та коректури видання.<ref name="Schmidt"/><ref>Wittgenstein, Ludwig. ''Tractatus Logico-Philosophicus''. London: Kegan Paul, Trench, Trubner &amp; Co., 1922. Титульна сторінка та видавнича примітка.</ref>
+
 == Структура твору ==
 
 == Філософський зміст ==

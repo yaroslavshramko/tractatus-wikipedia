@@ -252,4 +252,40 @@
 
 == Література ==
 
+=== Першоджерела ===
+
+* Wittgenstein, Ludwig. ''Tractatus Logico-Philosophicus''. London: Kegan Paul, Trench, Trubner &amp; Co., 1922.
+* Wittgenstein, Ludwig. ''Tractatus Logico-Philosophicus''. Translated by D. F. Pears and B. F. McGuinness. London: Routledge &amp; Kegan Paul, 1961.
+* Wittgenstein, Ludwig. ''Prototractatus: An Early Version of Tractatus Logico-Philosophicus''. Edited by B. F. McGuinness, T. Nyberg and G. H. von Wright. London: Routledge &amp; Kegan Paul, 1971.
+* Wittgenstein, Ludwig. ''Logisch-philosophische Abhandlung. Tractatus logico-philosophicus. Kritische Edition''. Herausgegeben von Brian McGuinness und Joachim Schulte. Frankfurt am Main: Suhrkamp, 1989.
+* Wittgenstein, Ludwig. ''Tractatus Logico-Philosophicus''. Translated by Michael Beaney. Oxford: Oxford University Press, 2023.
+* Вітгенштайн, Людвіг. ''Логіко-філософський трактат''. Переклад Ярослава Шрамка. Електронне видання, 2026.
+
+=== Дослідницька література ===
+
+* Anscombe, G. E. M. ''An Introduction to Wittgenstein’s Tractatus''. London: Hutchinson, 1959.
+* Beaney, Michael, and David G. Stern (eds.). [https://link.springer.com/book/9783032460165 ''Translating and Interpreting the Tractatus'']. Palgrave Macmillan, 2027.
+* Black, Max. ''A Companion to Wittgenstein’s Tractatus''. Cambridge: Cambridge University Press, 1964.
+* Crary, Alice, and Rupert Read (eds.). ''The New Wittgenstein''. London: Routledge, 2000.
+* Diamond, Cora. ''The Realistic Spirit: Wittgenstein, Philosophy, and the Mind''. Cambridge, MA: MIT Press, 1991.
+* Hacker, P. M. S. ''Insight and Illusion: Themes in the Philosophy of Wittgenstein''. Revised edition. Oxford: Clarendon Press, 1986.
+* Janik, Allan, and Stephen Toulmin. ''Wittgenstein’s Vienna''. New York: Simon and Schuster, 1973.
+* McGuinness, Brian. ''Wittgenstein: A Life. Young Ludwig (1889–1921)''. London: Duckworth, 1988.
+* McGuinness, Brian. ''Approaches to Wittgenstein: Collected Papers''. London: Routledge, 2002.
+* Morris, Michael. ''Routledge Philosophy GuideBook to Wittgenstein and the Tractatus''. London: Routledge, 2008.
+* Pears, David. ''The False Prison: A Study of the Development of Wittgenstein’s Philosophy''. Vol. 1. Oxford: Clarendon Press, 1987.
+* Stenius, Erik. ''Wittgenstein’s Tractatus: A Critical Exposition of Its Main Lines of Thought''. Oxford: Basil Blackwell, 1960.
+* Sullivan, Peter, and Michael Potter (eds.). ''Wittgenstein’s Tractatus: History and Interpretation''. Oxford: Oxford University Press, 2013.
+* White, Roger M. ''Wittgenstein’s Tractatus Logico-Philosophicus: A Reader’s Guide''. London: Continuum, 2006.
+* Zalabardo, José L. ''Representation and Reality in Wittgenstein’s Tractatus''. Oxford: Oxford University Press, 2015.
+* Zalabardo, José L. (ed.). ''Wittgenstein’s Tractatus Logico-Philosophicus: A Critical Guide''. Cambridge: Cambridge University Press, 2024.
+
 == Зовнішні покликання ==
+
+* [https://tractatus.in.ua/ Логіко-філософський трактат] — німецький оригінал, український переклад, глосарій та коментарі.
+* [https://www.gutenberg.org/ebooks/5740 Tractatus Logico-Philosophicus] — німецький текст та англійський переклад 1922 року в електронній бібліотеці Project Gutenberg.
+* [https://plato.stanford.edu/entries/wittgenstein/ Ludwig Wittgenstein] — стаття у ''Stanford Encyclopedia of Philosophy''.
+* [https://plato.stanford.edu/entries/wittgenstein-atomism/ Wittgenstein’s Logical Atomism] — стаття у ''Stanford Encyclopedia of Philosophy''.
+* [https://plato.stanford.edu/entries/wittgenstein-mathematics/ Wittgenstein’s Philosophy of Mathematics] — стаття у ''Stanford Encyclopedia of Philosophy''.
+* [https://wab.uib.no/wittgensteinonline.page The Wittgenstein Archives at the University of Bergen] — електронний архів рукописної спадщини Вітгенштайна.
+* [https://www.wittgensteinproject.org/ The Ludwig Wittgenstein Project] — багатомовна електронна бібліотека творів Вітгенштайна.

@@ -326,6 +326,8 @@
 * [https://wab.uib.no/wittgensteinonline.page The Wittgenstein Archives at the University of Bergen] — електронний архів рукописної спадщини Вітгенштайна.
 * [https://www.wittgensteinproject.org/ The Ludwig Wittgenstein Project] — багатомовна електронна бібліотека творів Вітгенштайна.
 
+{{Людвіг Вітгенштайн}}
+
 [[Категорія:Західна філософія]]
 [[Категорія:Твори 1921]]
 [[Категорія:Філософські твори]]

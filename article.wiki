@@ -1,4 +1,22 @@
 <!-- Робоча чернетка. Структуру та вступ затверджено. -->
+{{Картка книги
+|назва = Логіко-філософський трактат
+|назва_оригіналу = Logisch-philosophische Abhandlung
+|зображення = Tractatus title page.jpg
+|ширина = 220px
+|підпис = Титульна сторінка першого книжкового видання (1922)
+|автор = [[Людвіг Вітгенштайн]]
+|мова = німецька
+|тема = [[Філософія мови]], [[логіка]], [[метафізика]]
+|жанр = філософський трактат
+|місце = Лейпциг (1921); Лондон (1922)
+|видавництво_ориг = ''Annalen der Naturphilosophie'' (перша публікація); Kegan Paul, Trench, Trubner &amp; Co. (книжкове видання)
+|дата_публікації = 1921 (журнальна публікація); 1922 (книжкове видання)
+|переклад_укр = [[Попович Євген Оксентович|Євген Попович]] (1995); [[Шрамко Ярослав Владиславович|Ярослав Шрамко]] (2026)
+|дата публікації українською = 1995
+|носій = друковане видання
+}}
+
 '''Логіко-філософський трактат''' (нім. ''Logisch-philosophische Abhandlung'', лат. ''Tractatus Logico-Philosophicus'') — філософська праця австро-англійського філософа [[Людвіг Вітгенштайн|Людвіга Вітгенштайна]], одна з найвпливовіших праць у філософії XX століття.<ref>UNESCO. [https://media.unesco.org/sites/default/files/webform/mow001/austriacanada_nachlass_eng.pdf The Philosophical Nachlass of Ludwig Wittgenstein], 1.</ref> Вперше опублікована німецькою мовою 1921 року, а 1922 року вийшла окремим двомовним німецько-англійським виданням зі вступом [[Бертран Рассел|Бертрана Рассела]].<ref>Wittgenstein, Ludwig. ''Tractatus Logico-Philosophicus''. London: Kegan Paul, Trench, Trubner &amp; Co., 1922. Титульна сторінка та видавнича примітка.</ref> Це єдина філософська книга Вітгенштайна, опублікована за його життя.<ref>Stern, David G. [https://assets.cambridge.org/97805218/91325/frontmatter/9780521891325_frontmatter.pdf ''Wittgenstein’s Philosophical Investigations: An Introduction'']. Cambridge: Cambridge University Press, 2004, xi.</ref>
 
 Основний задум «Трактату» полягає у з'ясуванні взаємозв'язку між світом, думкою та мовою на основі дослідження їхньої логічної структури. Спираючись на логічний аналіз мови, Вітгенштайн прагне встановити межі того, що може бути осмислено виражене мовними засобами, і на цій основі визначити природу філософських проблем та завдання філософії.<ref>Wittgenstein, Ludwig. ''Tractatus Logico-Philosophicus''. Передмова; положення 4.003, 4.112, 4.113–4.116.</ref><ref name="SEP">Biletzki, Anat, and Anat Matar. [https://plato.stanford.edu/entries/wittgenstein/ Ludwig Wittgenstein]. ''Stanford Encyclopedia of Philosophy'', розділ 2.</ref>
